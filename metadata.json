@@ -1,0 +1,10 @@
+{
+  "name": "Remix PharmaGarde Congo",
+  "description": "Plateforme citoyenne et professionnelle de localisation des pharmacies de garde, disponibilité des médicaments en temps réel et gestion des tours de garde en République du Congo.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
